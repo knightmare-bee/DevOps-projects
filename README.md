@@ -13,7 +13,7 @@ I am transitioning into Cloud and DevOps engineering through hands-on infrastruc
 | [01 - VProfile — Vagrant](./vprofile-vagrant/) | Linux, Vagrant, Maven, Tomcat, Nginx, MariaDB, RabbitMQ, Memcached | Completed |
 | [02 - VProfile — Docker](./vprofile-docker/) | Docker, Docker Compose, container networking, multi-tier deployment | Completed |
 | [03 - EMart — Microservices](./emart-microservices/) | Docker, Angular, Node.js, Java, MongoDB, MySQL, Nginx, multi-stage builds | Completed |
-| 04 | [VProfile — AWS](./vprofile-aws/) | Multi-tier Java application deployment on AWS |
+| [04 - VProfile — AWS](./vprofile-aws/) | Multi-tier Java application deployment on AWS | Completed |
 ## Technical Learning Roadmap
 
 - Linux Administration and Networking
